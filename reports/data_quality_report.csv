@@ -1,0 +1,13 @@
+check,count
+missing_user_id,0
+missing_product_id,0
+missing_event_type,0
+missing_event_timestamp,0
+invalid_event_type,0
+duplicate_interactions,0
+missing_product_id_products,0
+missing_title,0
+missing_category,0
+invalid_price,0
+invalid_rating,0
+duplicate_products,0
